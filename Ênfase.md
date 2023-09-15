@@ -1,0 +1,1 @@
+*texto em itálico* e **texto em negrito**
